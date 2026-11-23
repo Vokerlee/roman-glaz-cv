@@ -1,3 +1,6 @@
+# Local build output
+/build/
+
 ## Core latex/pdflatex auxiliary files:
 *.aux
 *.lof
