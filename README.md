@@ -9,21 +9,19 @@ My curriculum vitae, written in LaTeX using AltaCV.
 - `src/cv_content_rightside.tex` — education, skills, and extra information.
 - `src/altacv.cls` — local AltaCV document class.
 - `cv.pdf` — compiled CV.
+- `Makefile` — builds and updates the compiled CV.
 - `build/` — generated files (ignored by Git).
 
 ## Build
 
-Requires `latexmk` and a LaTeX distribution with pdfLaTeX and the packages
+Requires Make, `latexmk`, and a LaTeX distribution with pdfLaTeX and the packages
 used by AltaCV.
 
 From the repository root:
 
 ```sh
-latexmk -cd -pdf -interaction=nonstopmode -halt-on-error -outdir=../build src/cv.tex
+make
 ```
 
-The result is `build/cv.pdf`. To update the PDF at the repository root:
-
-```sh
-cp build/cv.pdf cv.pdf
-```
+This compiles the CV in `build/` and updates `cv.pdf` at the repository root.
+You can also run `make pdf` explicitly.
