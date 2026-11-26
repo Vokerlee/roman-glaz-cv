@@ -6,7 +6,7 @@ My curriculum vitae, written in LaTeX using AltaCV.
 
 - `src/cv.tex` — main document and layout settings.
 - `src/cv_content_leftside.tex` — experience and projects.
-- `src/cv_content_rightside.tex` — education, skills, and extra information.
+- `src/cv_content_rightside.tex` — education, skills, and teaching.
 - `src/altacv.cls` — local AltaCV document class.
 - `cv.pdf` — compiled CV.
 - `Makefile` — builds and updates the compiled CV.

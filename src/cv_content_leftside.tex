@@ -1,75 +1,66 @@
-%% Provide the file name containing the sidebar contents as an optional parameter to \cvsection.
-%% You can always just use \marginpar{...} if you do
-%% not need to align the top of the contents to any
-%% \cvsection title in the "main" bar.
 \cvsection[cv_content_rightside]{Experience}
 
-    \cvevent{OS intelligent scheduling}{\href{https://career.huawei.ru/rri/en/}{Huawei RRI}}{jul 2022 -- aug 2024}{}
+    \cvevent{\href{https://www.sberbank.ru}{\textbf{Sber}} {\small\color{body!65}(Sep 2024 -- present)}}
+        {\textnormal{Computer system simulation}}{}{}
     \begin{itemize}
-        \item International patent ''Computing performance improving method and electronic device'',
-            \href{https://patents.google.com/patent/WO2025029163A1}{Google patents}.
-        \smallskip
-        \item Algorithms for linux kernel scheduler, workload-based CPU \& memory frequencies
-            scaling, power models for ARM64 mobile platforms.
-        \item Benchmark for kernel schedulers (reproduction of microarchitecture event statistics and thread
-            synchronization patterns for real mobile apps).
+        \item Contributed to microarchitecture research and instruction set architecture (ISA) changes.
+        \item Own several key C++23 simulator subsystems.
+        \item Optimize simulator performance through low-level code and concurrency improvements.
+    \end{itemize}
+    {\small\color{body!65}Project details confidential under NDA.}\par
+
+    \par\vspace{-\parskip}
+    {\color{body!25}\rule{\linewidth}{0.4pt}}\par
+    \medskip
+
+    \cvevent{\href{https://career.huawei.ru/rri/en/}{\textbf{Huawei RRI}} {\small\color{body!65}(Jul 2022 -- Aug 2024)}}
+        {\textnormal{Linux kernel scheduling \& power management}}{}{}
+    \begin{itemize}
+        \item Co-inventor, international patent publication:
+            \href{https://patents.google.com/patent/WO2025029163A1}
+                {``Computing performance improving method and electronic device''}.\\
+            Published evaluation: CPU time \textminus19.2\%; power consumption
+            \textminus2.4\% versus the stated baseline.
+        \item Developed Linux kernel scheduler algorithms and power models for
+            ARM64 mobile platforms; implemented workload-based CPU and memory
+            frequency scaling.
+        \item Developed a scheduler benchmark reproducing microarchitectural event
+            statistics and thread synchronization patterns of mobile applications.
     \end{itemize}
 
-    \cvevent{Computer system simulation}{\href{https://www.sberbank.ru}{Sber}}{sep 2024 -- now}{}
-    \begin{itemize}
-        \item C++20 developer
-        \item NDA
-    \end{itemize}
+\cvsection{Selected systems projects}
 
-\cvsection{Pet projects}
+    \textbf{\href{https://github.com/Vokerlee/gem5-arm-dev}{gem5 \& Linux DVFS}}\par
     \smallskip
-
     \begin{itemize}
-        \item \href{https://github.com/Vokerlee/riscv64-simulator}
-                   {RISC-V 64-bit functional simulator} -- custom simulator with RV64IM instruction set
-            interpretation via threaded-code, MMU \& TLB.
-        \item \href{https://github.com/Vokerlee/EVM}
-                   {Echo Virtual Machine (EVM)} -- custom register-based virtual machine
-            with incremental garbage collector.
-        \item \href{https://github.com/Vokerlee/VSSH}
-                   {Vokerlee SSH} -- custom secure shell implementation (TCP + UDP with delivery guarantee)
-            with symmetric \& asymmetric encryption, linux virtual terminals \& PAM \& cgroups.
-        \item \href{https://github.com/Vokerlee/linux-api-course/tree/master/5.%20Daemon-backuper}
-                   {Incremental $inotify$ daemon-backuper} -- incremental backup-system (daemon), implemented
-            via $inotify$ Linux kernel subsystem.
-        \item Gem5 \& Linux:
-        \begin{enumerate}
-            \item \href{https://github.com/Vokerlee/gem5-arm-dev}
-                       {Gem5} -- added cache PMU events for ARM64, 3-level cache CPU-cluster system.
-            \item \href{https://github.com/Vokerlee/linux-6.1-arm-gem5}
-                       {Linux 6.1 patches for Gem5} -- implemented drivers $cpufreq$ \& $devfreq$ (+ $clk$)
-                for DVFS support for all components in Gem5.
-        \end{enumerate}
-        \item \href{https://github.com/Vokerlee/llvm-practice}
-                   {LLVM practise} -- LLVM front-end of imperative language \& own LLVM back-end of RISC-V like
-            architecture with custom graphics extensions (binaries are powered by own
-            \href{https://github.com/Vokerlee/riscv64-simulator/tree/griscv_llvm_sim}{RISC-V 64-bit simulator}).
-        \item \href{https://github.com/Vokerlee/cpu-riscv64-pipeline}
-                   {RISC-V 64-bit CPU pipeline simulator} -- low-level simulator (System Verilog) of in-order CPU
-            core pipeline with support of execution of ELF files with RV64I instruction set.
-
+        \item Extended gem5 with ARM64 cache PMU events and a CPU-cluster configuration with
+            three cache levels.
+        \item Implemented \texttt{cpufreq}, \texttt{devfreq}, and clock drivers
+            in \href{https://github.com/Vokerlee/linux-6.1-arm-gem5}{Linux 6.1}
+            to support dynamic voltage and frequency scaling in gem5.
     \end{itemize}
 
-\clearpage
+    \par\vspace{-\parskip}
+    {\color{body!25}\rule{\linewidth}{0.4pt}}\par
+    \medskip
 
-% \cvsection[page2sidebar]{Publications}
+    \textbf{\href{https://github.com/Vokerlee/riscv64-simulator}{RISC-V functional simulator}}\par
+    \smallskip
+    \begin{itemize}
+        \item Built an RV64IM simulator with threaded-code instruction interpretation,
+            an MMU, and a TLB.
+    \end{itemize}
 
-\nocite{*}
+    \par\vspace{-\parskip}
+    {\color{body!25}\rule{\linewidth}{0.4pt}}\par
+    \medskip
 
-% \printbibliography[heading=pubtype,title={\printinfo{\faBook}{Books}},type=book]
-% \divider
-% \printbibliography[heading=pubtype,title={\printinfo{\faFileTextO}{Journal Articles}}, type=article]
-% \divider
-% \printbibliography[heading=pubtype,title={\printinfo{\faGroup}{Conference Proceedings}},type=inproceedings]
-
-% %% If the NEXT page doesn't start with a \cvsection but you'd
-% %% still like to add a sidebar, then use this command on THIS
-% %% page to add it. The optional argument lets you pull up the
-% %% sidebar a bit so that it looks aligned with the top of the
-% %% main column.
-% % \addnextpagesidebar[-1ex]{page3sidebar}
+    \textbf{\href{https://github.com/Vokerlee/llvm-practice}{LLVM compiler toolchain}}\par
+    \smallskip
+    \begin{itemize}
+        \item Implemented an LLVM frontend and backend for an imperative language and a
+            RISC-V-like architecture with custom graphics extensions.
+        \item Executed generated binaries using a
+            \href{https://github.com/Vokerlee/riscv64-simulator/tree/griscv_llvm_sim}
+            {custom RISC-V simulator}.
+    \end{itemize}
